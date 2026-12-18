@@ -12,9 +12,10 @@
 | 01 | 跨境多店铺防关联 | [一个人管 5 家跨境店铺后台，怎么切号不串 Cookie 又不把代理配混？](docs/01-cross-border-multi-store-isolation-playbook.md) |
 | 02 | 自媒体矩阵发稿核对与防串号 | [自媒体矩阵（小红书 / 公众号 / 头条 / 知乎）同时管 6–10 个账号，发稿前怎么核对才不会发错号或串号？](docs/02-media-matrix-preflight-and-anti-mixup-playbook.md) |
 | 03 | 代理掉线应急与防直连串线 | [跨境店铺或矩阵号代理突然超时掉线怎么办？为什么千万别临时切回本地直连（附 5 分钟应急排查清单）](docs/03-proxy-timeout-emergency-playbook-and-no-direct-fallback.md) |
+| 04 | 团队交接与离职权限回收 | [团队早晚班客服交接与员工离职怎么回收店铺权限？加密环境、团队共享与 Cookie 边界实战清单](docs/04-shift-handoff-and-offboarding-access-boundary-playbook.md) |
 
 ## 后续更新方向
 
-- 团队早晚班客服交接与员工离职回收：店铺权限、加密环境与 Cookie 导出边界清单
+- 个人或小团队多设备同步环境与书签：云同步与导出 Cookie 的分工边界
 - 电脑端与手机端配合外出查单、回售后的跨端环境一致性做法
 - 换新电脑或重装系统时的多店铺环境、书签与登录态平滑迁移清单
