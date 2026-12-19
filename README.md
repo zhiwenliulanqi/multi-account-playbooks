@@ -13,9 +13,10 @@
 | 02 | 自媒体矩阵发稿核对与防串号 | [自媒体矩阵（小红书 / 公众号 / 头条 / 知乎）同时管 6–10 个账号，发稿前怎么核对才不会发错号或串号？](docs/02-media-matrix-preflight-and-anti-mixup-playbook.md) |
 | 03 | 代理掉线应急与防直连串线 | [跨境店铺或矩阵号代理突然超时掉线怎么办？为什么千万别临时切回本地直连（附 5 分钟应急排查清单）](docs/03-proxy-timeout-emergency-playbook-and-no-direct-fallback.md) |
 | 04 | 团队交接与离职权限回收 | [团队早晚班客服交接与员工离职怎么回收店铺权限？加密环境、团队共享与 Cookie 边界实战清单](docs/04-shift-handoff-and-offboarding-access-boundary-playbook.md) |
+| 05 | 多设备云同步与 Cookie 迁移边界 | [个人或小团队多设备同步环境与书签：云同步与导出 Cookie 的分工边界实战](docs/05-multi-device-sync-vs-cookie-export-playbook.md) |
 
 ## 后续更新方向
 
-- 个人或小团队多设备同步环境与书签：云同步与导出 Cookie 的分工边界
 - 电脑端与手机端配合外出查单、回售后的跨端环境一致性做法
 - 换新电脑或重装系统时的多店铺环境、书签与登录态平滑迁移清单
+- 多账号日常巡检与页面素材采集（图片提取 / 视频嗅探 / 只读脚本）防污染操作手册
