@@ -15,9 +15,10 @@
 | 04 | 团队交接与离职权限回收 | [团队早晚班客服交接与员工离职怎么回收店铺权限？加密环境、团队共享与 Cookie 边界实战清单](docs/04-shift-handoff-and-offboarding-access-boundary-playbook.md) |
 | 05 | 多设备云同步与 Cookie 迁移边界 | [个人或小团队多设备同步环境与书签：云同步与导出 Cookie 的分工边界实战](docs/05-multi-device-sync-vs-cookie-export-playbook.md) |
 | 06 | 电脑坐班 + 手机外出查单回售后 | [电脑端坐班 + 手机端外出查单回售后：多店铺跨端环境一致性实战与避坑问答](docs/06-mobile-and-desktop-on-the-go-order-support-playbook.md) |
+| 07 | 换新电脑或重装系统平滑迁移 | [换新电脑或重装系统时，多店铺环境、书签、加密密码与登录态怎么平滑迁移？实战核对清单与避坑问答](docs/07-device-upgrade-os-reinstall-migration-checklist.md) |
 
 ## 后续更新方向
 
-- 换新电脑或重装系统时的多店铺环境、书签与登录态平滑迁移清单
 - 多账号日常巡检与页面素材采集（图片提取 / 视频嗅探 / 只读脚本）防污染操作手册
 - 旺季大促客服排班：如何把订单售后权限与店主收款结算环境物理分层
+- 跨国店铺与自媒体矩阵环境定期备份、归档与旧设备彻底清退规范
