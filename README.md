@@ -18,9 +18,10 @@
 | 07 | 换新电脑或重装系统平滑迁移 | [换新电脑或重装系统时，多店铺环境、书签、加密密码与登录态怎么平滑迁移？实战核对清单与避坑问答](docs/07-device-upgrade-os-reinstall-migration-checklist.md) |
 | 08 | 日常巡检与页面素材采集防污染 | [多账号日常巡检与页面素材采集（图片提取 / 视频嗅探 / 只读脚本）防污染操作手册](docs/08-daily-store-patrol-and-media-collection-anti-pollution-sop.md) |
 | 09 | 旺季大促客服排班与收款环境物理分层 | [旺季大促客服排班怎么把订单售后权限与店主收款结算环境物理分层？](docs/09-peak-season-support-scheduling-and-billing-isolation-sop.md) |
+| 10 | 定期备份、冻结归档与旧设备彻底清退 | [跨国店铺与自媒体矩阵环境怎么定期备份、归档并彻底清退旧设备？](docs/10-multi-store-and-media-env-backup-archiving-and-device-retire-sop.md) |
 
 ## 后续更新方向
 
-- 跨国店铺与自媒体矩阵环境定期备份、归档与旧设备彻底清退规范
 - 多标签固定、单标签静音与快速定位已开窗口：旺季 10+ 后台防误关工作台习惯
 - 跨平台（Windows / macOS / 手机端）大促前 15 分钟环境与网络自查核对清单
+- 海外社媒矩阵账号异常校验前后的环境止损与复核流程
