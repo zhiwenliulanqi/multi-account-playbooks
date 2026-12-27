@@ -20,6 +20,7 @@
 | 09 | 旺季大促客服排班与收款环境物理分层 | [旺季大促客服排班怎么把订单售后权限与店主收款结算环境物理分层？](docs/09-peak-season-support-scheduling-and-billing-isolation-sop.md) |
 | 10 | 定期备份、冻结归档与旧设备彻底清退 | [跨国店铺与自媒体矩阵环境怎么定期备份、归档并彻底清退旧设备？](docs/10-multi-store-and-media-env-backup-archiving-and-device-retire-sop.md) |
 | 11 | 多标签固定、静音与已开窗口秒切 | [旺季同时开 10+ 个店铺后台怎么防误关？多标签固定、静音与窗口秒切习惯](docs/11-pin-tabs-mute-audio-and-locate-open-windows-sop.md) |
+| 12 | 跨平台大促前 15 分钟自查核对 | [跨平台（Windows / macOS / 手机端）大促前 15 分钟环境与网络自查核对清单](docs/12-pre-sale-15min-environment-and-network-preflight-sop.md) |
 
 ## 垂直行业专题子仓
 
@@ -27,6 +28,6 @@
 
 ## 后续更新方向
 
-- 跨平台（Windows / macOS / 手机端）大促前 15 分钟环境与网络自查核对清单
 - 海外社媒矩阵账号异常校验前后的环境止损与复核流程
 - 多店铺日常下载文件（对账单 / 报关单 / 退货凭证）按环境隔离归档习惯
+- 独立站与跨境多店定期清理浏览器缓存、站点权限与保存密码边界核对
