@@ -21,6 +21,7 @@
 | 10 | 定期备份、冻结归档与旧设备彻底清退 | [跨国店铺与自媒体矩阵环境怎么定期备份、归档并彻底清退旧设备？](docs/10-multi-store-and-media-env-backup-archiving-and-device-retire-sop.md) |
 | 11 | 多标签固定、静音与已开窗口秒切 | [旺季同时开 10+ 个店铺后台怎么防误关？多标签固定、静音与窗口秒切习惯](docs/11-pin-tabs-mute-audio-and-locate-open-windows-sop.md) |
 | 12 | 跨平台大促前 15 分钟自查核对 | [跨平台（Windows / macOS / 手机端）大促前 15 分钟环境与网络自查核对清单](docs/12-pre-sale-15min-environment-and-network-preflight-sop.md) |
+| 13 | 临时外链与端口 / WebRTC 自检 | [多账号运营怎么查陌生外链不污染店铺环境？「打开无痕环境」与本地端口 / WebRTC 异常自检避坑指南](docs/13-incognito-env-external-link-check-and-webrtc-port-scan-pitfalls.md) |
 
 ## 垂直行业专题子仓
 
@@ -28,6 +29,6 @@
 
 ## 后续更新方向
 
+- 浏览器更新升级与内核变更前后，多账号环境指纹稳定性核对与回滚预案
 - 海外社媒矩阵账号异常校验前后的环境止损与复核流程
-- 多店铺日常下载文件（对账单 / 报关单 / 退货凭证）按环境隔离归档习惯
 - 独立站与跨境多店定期清理浏览器缓存、站点权限与保存密码边界核对
