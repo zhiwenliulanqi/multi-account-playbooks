@@ -22,6 +22,7 @@
 | 11 | 多标签固定、静音与已开窗口秒切 | [旺季同时开 10+ 个店铺后台怎么防误关？多标签固定、静音与窗口秒切习惯](docs/11-pin-tabs-mute-audio-and-locate-open-windows-sop.md) |
 | 12 | 跨平台大促前 15 分钟自查核对 | [跨平台（Windows / macOS / 手机端）大促前 15 分钟环境与网络自查核对清单](docs/12-pre-sale-15min-environment-and-network-preflight-sop.md) |
 | 13 | 临时外链与端口 / WebRTC 自检 | [多账号运营怎么查陌生外链不污染店铺环境？「打开无痕环境」与本地端口 / WebRTC 异常自检避坑指南](docs/13-incognito-env-external-link-check-and-webrtc-port-scan-pitfalls.md) |
+| 14 | 版本升级指纹核对与异常回滚 | [指纹浏览器更新升级会影响已登录账号吗？版本升级前备份、内核指纹稳定性核对与异常回滚 SOP](docs/14-browser-update-kernel-upgrade-fingerprint-stability-and-rollback-sop.md) |
 
 ## 垂直行业专题子仓
 
@@ -29,6 +30,6 @@
 
 ## 后续更新方向
 
-- 浏览器更新升级与内核变更前后，多账号环境指纹稳定性核对与回滚预案
-- 海外社媒矩阵账号异常校验前后的环境止损与复核流程
+- 海外社媒矩阵账号触发安全校验前后的环境止损、网络复核与恢复流程
 - 独立站与跨境多店定期清理浏览器缓存、站点权限与保存密码边界核对
+- 多店财务对账、下载发票报表与客服日常查单窗口的本地文件防串档习惯
